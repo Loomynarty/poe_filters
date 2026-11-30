@@ -432,7 +432,7 @@ Hide
 	DisableDropSound
 Show
 	BaseType "Blacksmith's Whetstone" "Armourer's Scrap" 
-	StackSize >= 6
+	StackSize >= 2
 	Class Currency
 	SetBackgroundColor 0 150 0
 	SetBorderColor 0 0 0
@@ -8117,7 +8117,7 @@ Show
 ###################################################################################
 #top and rare gems
 Show
-	BaseType "Item Quantity" "Enlighten" 
+	BaseType "Item Quantity"
 	SetBackgroundColor 250 250 250
 	SetBorderColor 0 0 0
 	SetTextColor 27 162 155
