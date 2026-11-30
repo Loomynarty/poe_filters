@@ -8159,7 +8159,7 @@ Show
 	MinimapIcon 1 White Triangle
 	PlayEffect Cyan
 Show
-	BaseType "Enhance" "Empower" "Vaal Breach" "Pact of"
+	BaseType "Enhance" "Empower" "Enlighten" "Vaal Breach" "Pact of"
 	Class Gem
 	SetBackgroundColor 27 162 155
 	SetBorderColor 0 0 0
