@@ -793,40 +793,8 @@ Show
 #Prophecy (v2.3) - Purple - REMOVED as of 3.17 (has been deleted from the game)
 
 #Essence (v2.4) - Raised Colors (Green->Teal)
-#general overrides - next 3 blocks in general filter only
 Show
-	BaseType "Screaming Essence"
-	AreaLevel <= 67
-	Class Currency
-	SetBackgroundColor 0 75 75
-	SetBorderColor 0 0 0
-	SetTextColor 0 250 250
-	SetFontSize 30
-	PlayAlertSound 3 200
-	MinimapIcon 2 Cyan Circle
-	PlayEffect Cyan Temp
-Show
-	BaseType "Wailing Essence"
-	AreaLevel <= 67
-	Class Currency
-	SetBackgroundColor 0 75 50
-	SetBorderColor 0 0 0
-	SetTextColor 0 250 175
-	SetFontSize 30
-	MinimapIcon 1 Green Circle
-	PlayEffect Green Temp
-Show
-	BaseType "Essence"
-	AreaLevel <= 67
-	Class Currency
-	SetBackgroundColor 0 75 0
-	SetBorderColor 0 0 0
-	SetTextColor 0 250 0
-	SetFontSize 30
-	MinimapIcon 2 Green Circle
-	PlayEffect Green Temp
-Show
-	BaseType "Essence of Hysteria" "Essence of Insanity" "Essence of Horror" "Essence of Delirium" "Essence of Desolation"
+	BaseType "Essence of Hysteria" "Essence of Insanity" "Essence of Horror" "Essence of Delirium" "Essence of Desolation" "Essence of Trickery" 
 	Class Currency
 	SetBackgroundColor 80 0 40
 	SetBorderColor 250 250 250
@@ -2015,7 +1983,7 @@ Show
 
 # Temporary block for new items
 Show
-	BaseType "Essence of Trickery" "Frayed Thread" "Cursed Poppet" "Mycelium Core"
+	BaseType "Frayed Thread" "Cursed Poppet" "Mycelium Core"
 	SetFontSize 30
 	SetTextColor 0 240 190 255
 	SetBorderColor 0 240 190 255
